@@ -28,9 +28,13 @@ The project is planned as a paid toolkit with a free community edition published
 
 ## About the author
 
-Built by **Ricardo Ferreira**, a senior software engineer from Brazil with 20+ years of experience designing and running backend systems, most of them on .NET/C#. This toolkit distills hard-earned billing lessons from real production systems — every design decision is documented, and every guarantee is covered by a test you can read and run.
+Built by **Ricardo Ferreira**, a senior software engineer from Brazil with 20+ years of experience designing and running backend systems, most of them on .NET/C#. This toolkit is meant to distill billing lessons from production systems. The code, its tests and the design decisions behind it are not published yet; each will be added here as it is ready.
 
 Open to interesting conversations about backend engineering, billing systems, and remote work. Reach out here on GitHub.
+
+## Contributing
+
+There is no code to contribute to yet. Questions and suggestions are welcome as GitHub issues. Pull requests with code will be considered once the first code is published.
 
 ## License
 
