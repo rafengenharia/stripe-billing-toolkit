@@ -2,7 +2,7 @@
 
 A planned toolkit for subscription billing with Stripe in ASP.NET Core (.NET 10).
 
-**Status: early development. This repository currently contains only this README and the license. No code, tests or CI are published yet.**
+**Status: early development. This repository currently contains only this README, the license and a .gitignore. No code, tests or CI are published yet.**
 
 ## The problem
 
