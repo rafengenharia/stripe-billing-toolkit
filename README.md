@@ -1,37 +1,31 @@
 # Stripe Billing Toolkit for .NET
 
-Subscription billing with Stripe, done right in ASP.NET Core (.NET 10) — the parts most samples skip, with the test suite to prove them.
+A planned toolkit for subscription billing with Stripe in ASP.NET Core (.NET 10).
 
-## What it is
+**Status: early development. This repository currently contains only this README and the license. No code, tests or CI are published yet.**
 
-Most Stripe integration samples stop at checkout. Production breaks one step later: webhooks arrive twice, out of order, or retry after a failure — and naive handlers corrupt subscription state. This toolkit is that missing layer:
+## The problem
 
-- **Idempotent webhook processing** — dedup, retries, out-of-order delivery, signature validation
-- **Plans and checkout** — free/pro tiers wired end to end
-- **Proration** — plan changes without billing surprises
-- **Customer portal** — cancel and reactivate flows
-- **Fake billing provider** — develop locally without a Stripe account
-- **30+ automated tests**, including against stripe-mock
+Most Stripe integration samples stop at checkout. Production breaks one step later: webhooks arrive twice, out of order, or retry after a failure, and naive handlers corrupt subscription state. The goal of this toolkit is to cover that missing layer.
 
-## Stack
+## Planned scope
 
-.NET 10 (LTS) · ASP.NET Core · vertical slices · Stripe.net SDK · xUnit · GitHub Actions CI.
-No MediatR, no AutoMapper — zero commercial-license dependencies for buyers.
+Nothing below is available yet. This is the plan, in order:
 
-## Status
-
-In active development. The full toolkit is a paid product; a free community tier will be published in this repository. Watch the repo to follow along.
-
-## Roadmap
-
-1. Idempotent Stripe webhook handler + test suite
-2. Plans Free/Pro + checkout
+1. Idempotent Stripe webhook handler: dedup, retries, out-of-order delivery, signature validation, with an automated test suite
+2. Plans (Free and Pro) and checkout
 3. Proration on plan change
-4. Customer portal + cancel/reactivate
-5. Fake provider for local development
+4. Customer portal with cancel and reactivate flows
+5. Fake billing provider for local development without a Stripe account
 
-## About the author
+## Intended stack
 
-Built by **Ricardo Ferreira**, a senior software engineer from Brazil with 20+ years of experience designing and running backend systems, most of them on .NET/C#. This toolkit distills hard-earned billing lessons from real production systems — every design decision is documented, and every guarantee is covered by a test you can read and run.
+.NET 10 (LTS), ASP.NET Core, vertical slices, the official Stripe.net SDK, xUnit, GitHub Actions. The aim is zero commercial-license dependencies (no MediatR, no AutoMapper). These are design goals, not claims about published code.
 
-Open to interesting conversations about backend engineering, billing systems, and remote work. Reach out here on GitHub.
+## Editions
+
+The project is planned as a paid toolkit with a free community edition published in this repository. Scope and terms of each edition are not final, and the community edition is not published yet.
+
+## License
+
+[MIT](LICENSE). The license applies to what is published in this repository.
