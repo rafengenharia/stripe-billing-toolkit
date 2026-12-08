@@ -26,6 +26,12 @@ Nothing below is available yet. This is the plan, in order:
 
 The project is planned as a paid toolkit with a free community edition published in this repository. Scope and terms of each edition are not final, and the community edition is not published yet.
 
+## About the author
+
+Built by **Ricardo Ferreira**, a senior software engineer from Brazil with 20+ years of experience designing and running backend systems, most of them on .NET/C#. This toolkit distills hard-earned billing lessons from real production systems — every design decision is documented, and every guarantee is covered by a test you can read and run.
+
+Open to interesting conversations about backend engineering, billing systems, and remote work. Reach out here on GitHub.
+
 ## License
 
 [MIT](LICENSE). The license applies to what is published in this repository.
